@@ -1,5 +1,7 @@
 # Agent Prompts for Camelot Web App
 
+Look in .env for env vars.
+
 ## Phase 1: Critical Path Setup
 
 ### Agent 1.1: Project Foundation
