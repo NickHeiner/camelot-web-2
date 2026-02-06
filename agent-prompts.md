@@ -36,7 +36,7 @@ Merge the eslint config into this project's eslint config where it makes sense.
 
 ### Agent 2.1: Authentication Setup
 ```
-Integrate Clerk authentication into the existing Next.js Camelot game app.
+Integrate Clerk authentication into the existing Next.js Camelot game app. See the attached clerk-prompt.md for instructions.
 
 Tasks:
 1. Install @clerk/nextjs and set up Clerk
@@ -53,7 +53,7 @@ Ensure the auth flow works smoothly and all protected routes redirect to sign-in
 
 ### Agent 2.2: Convex Backend Setup
 ```
-Set up Convex as the backend for the Camelot game app.
+Set up Convex as the backend for the Camelot game app. You may find some data already in the Convex db; you can delete it and start over. No need for backwards compat. Run `npm convex dev`.
 
 Tasks:
 1. Install and initialize Convex
