@@ -1,6 +1,6 @@
 # Agent Prompts for Camelot Web App
 
-## Phase 1: Critical Path Setup (Sequential - Claude Code)
+## Phase 1: Critical Path Setup
 
 ### Agent 1.1: Project Foundation
 ```
@@ -34,7 +34,7 @@ For the logic/types/tests, copy them into an appropriate dir.
 
 Merge the eslint config into this project's eslint config where it makes sense.
 
-### Agent 2.1: Authentication Setup (Claude Code)
+### Agent 2.1: Authentication Setup
 ```
 Integrate Clerk authentication into the existing Next.js Camelot game app.
 
@@ -51,7 +51,7 @@ Tasks:
 Ensure the auth flow works smoothly and all protected routes redirect to sign-in when unauthenticated.
 ```
 
-### Agent 2.2: Convex Backend Setup (Claude Code)
+### Agent 2.2: Convex Backend Setup
 ```
 Set up Convex as the backend for the Camelot game app.
 
@@ -75,7 +75,7 @@ Tasks:
 Follow the data models in AGENTS.md. Ensure all mutations validate data properly.
 ```
 
-### Agent 2.3: Game Board UI (Codex)
+### Agent 2.3: Game Board UI
 ```
 Build the game board component for Camelot using the existing types and structure.
 
@@ -100,7 +100,7 @@ Tasks:
 The board should be responsive and look good on mobile. Use Tailwind classes for styling.
 ```
 
-### Agent 2.4: Game Integration (Claude Code)
+### Agent 2.4: Game Integration
 ```
 Integrate the camelot-engine with the UI and backend.
 
@@ -124,7 +124,7 @@ Tasks:
 Ensure moves are validated both client-side (for immediate feedback) and server-side (for security).
 ```
 
-### Agent 2.5: Monitoring Setup (Claude Code)
+### Agent 2.5: Monitoring Setup
 ```
 Set up Datadog monitoring for the Camelot game app.
 
@@ -149,7 +149,7 @@ Tasks:
 Use environment variables for API keys. Create a comprehensive monitoring setup that helps track both technical performance and user behavior.
 ```
 
-### Agent 2.6: Game Features (Codex)
+### Agent 2.6: Game Features
 ```
 Implement core game features for the Camelot web app.
 
@@ -179,7 +179,7 @@ Tasks:
 Use Zustand or Context for local game state that doesn't need to be in Convex.
 ```
 
-### Agent 2.7: User Features (Codex)
+### Agent 2.7: User Features
 ```
 Build user profile and game history features.
 
@@ -207,7 +207,7 @@ Tasks:
 Make everything responsive and fast-loading with proper loading states.
 ```
 
-### Agent 2.8: Game Creation Flow (Codex)
+### Agent 2.8: Game Creation Flow
 ```
 Build the game creation and joining flow.
 
@@ -238,7 +238,7 @@ Tasks:
 Focus on making the flow smooth and intuitive.
 ```
 
-### Agent 2.9: Polish and Responsive Design (Codex)
+### Agent 2.9: Polish and Responsive Design
 ```
 Polish the UI and ensure everything is responsive and accessible.
 
@@ -271,7 +271,7 @@ Tasks:
 Test on various devices and ensure consistent experience.
 ```
 
-### Agent 2.10: Documentation and Deployment (Claude Code)
+### Agent 2.10: Documentation and Deployment
 ```
 Prepare the project for deployment and create documentation.
 
@@ -304,10 +304,10 @@ Tasks:
 Ensure the project is ready for production deployment and future contributors.
 ```
 
-## Coordination Notes
+---
 
-- Agents 2.1 through 2.10 can work in parallel after Agent 1.1 completes
-- Each agent should create feature branches
-- Agents should not modify files outside their scope without coordination
-- Use conventional commits for clear history
-- Test your features in isolation before merging
+**You have one shot to complete this entire task. Do not ask the user follow-up questions or present an unimplemented plan. Just do it!**
+
+**Work Log & Version Control:**
+- Keep a work log in `WORKLOG.md` documenting your progress, decisions, and any issues encountered.
+- Git commit your work as you go with meaningful commit messages.
